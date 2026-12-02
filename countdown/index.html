@@ -34,6 +34,21 @@
     91%, 93%, 95% { opacity: 0.18; }
     92%, 94%, 96% { opacity: 1; }
   }
+  .title {
+    display: none;
+    color: #ff5a5a;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 10px;
+    text-transform: uppercase;
+    text-align: center;
+    padding-top: 10px;
+    text-shadow: 0 0 6px #ff0000, 0 0 16px #b00000;
+    user-select: none;
+  }
+  /* ?title= set: show the title and tighten the clock so it still fits a 240px-tall source. */
+  body.has-title .title { display: block; }
+  body.has-title .clock { padding: 0 32px 4px; line-height: 1.1; }
   .label {
     color: #d99393;
     font-size: 18px;
@@ -46,11 +61,17 @@
 </style>
 </head>
 <body>
+<div class="title" id="t"></div>
 <div class="clock" id="c">00:00:00:00</div>
 <div class="label">DAYS &middot; HOURS &middot; MINUTES &middot; SECONDS</div>
 <script>
   const params = new URLSearchParams(location.search);
   const targetIso = params.get('t') || '2027-02-04T16:23:28Z';
+  const title = params.get('title');
+  if (title) {
+    document.getElementById('t').textContent = title;
+    document.body.classList.add('has-title');
+  }
   const target = new Date(targetIso);
   const el = document.getElementById('c');
   const pad = (n, w = 2) => String(Math.max(0, Math.floor(n))).padStart(w, '0');
