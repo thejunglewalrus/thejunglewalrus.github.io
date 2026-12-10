@@ -96,6 +96,13 @@ h2 { margin: 0; font: 700 2rem/1.02 var(--font-display); text-transform: upperca
 .out__title { grid-column: 1; font: 700 1.1875rem/1.1 var(--font-display); letter-spacing: .03em; text-transform: uppercase; }
 .out svg { grid-column: 2; grid-row: 1 / span 2; width: 1.25rem; height: 1.25rem; color: var(--accent); transition: transform .2s ease; }
 .out:hover svg { transform: translateX(3px); }
+.since { margin: 1rem 0 .25rem; padding: .7rem .95rem .8rem; border-left: 3px solid var(--accent); background: color-mix(in srgb, var(--accent) 8%, transparent); border-radius: 0 8px 8px 0; }
+.since::before { content: "What happened"; display: block; margin-bottom: .55rem; font: 600 .6875rem/1 var(--font-ui); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.since .promises { gap: .55rem; }
+.since .promises li::before { background: var(--accent); }
+.tag--done { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, transparent); background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.tag--part { color: var(--gold); border-color: color-mix(in srgb, var(--gold) 45%, transparent); background: color-mix(in srgb, var(--gold) 10%, transparent); }
+.tag--west { color: var(--fg); border-color: var(--fg-muted); }
 .art { margin: 0 0 .9rem; display: grid; gap: .4rem; }
 .art img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 7; object-fit: cover; object-position: 50% 62%; border-radius: 8px; border: 1px solid var(--plate-line); }
 .art figcaption { font: 500 .75rem/1.35 var(--font-ui); color: var(--fg-muted); }
@@ -304,16 +311,18 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
         <div class="card"><div class="card__head title">
           <span class="kicker">Lost Ark · Korean server</span>
           <h1>The road to winter</h1>
-          <p class="dek">This page covers every promise from Smilegate's Oct 29 broadcast, in the order it comes due. Outgoing director Jeon Jae-hak called himself "a guilty man". This is what Lee Byung-tak now has to deliver.</p>
-          <p class="next" id="next">Next stop <b>Nov 4</b> <a href="#nov4">The 8th anniversary patch and five quick fixes</a></p>
+          <p class="dek">This page covers every promise from Smilegate's Oct 29 broadcast, in the order it comes due. Outgoing director Jeon Jae-hak called himself "a guilty man". This is what Lee Byung-tak now has to deliver, and what he has delivered so far.</p>
+          <p class="next" id="next">Next stop <b>Dec 16</b> <a href="#dec16">Last call for the West's catch-up events</a></p>
           <div class="key" aria-label="Key">
             <span><i class="mk mk--date"></i>Confirmed date</span>
             <span><i class="mk mk--window"></i>A window, no exact date</span>
             <span><i class="mk mk--none"></i>No date given</span>
+            <span><span class="tag tag--done">Delivered</span><span class="key__t">It happened as promised</span></span>
+            <span><span class="tag tag--west">West</span><span class="key__t">A date for NA and EU</span></span>
             <span class="who who--lee">Lee Byung-tak, new director</span>
             <span class="who who--jeon">Jeon Jae-hak, outgoing director</span>
           </div>
-          <p class="note">Dates are for the Korean server. NA and EU follow later on their own schedule, so the useful part for us is the order. Every timecode opens Smilegate's broadcast VOD at that moment.</p>
+          <p class="note">Dates are for the Korean server unless a stop is tagged West. NA and EU get the winter update as <b>The Gods Collide</b>, rolling out in phases from Jan 20, 2027, about four weeks after Korea. Each stop that has come due has a "What happened" box. Every timecode opens that broadcast's VOD at that moment.</p>
           <div class="only-stage"><a class="start" href="#nov4" data-go="1">Start the road <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a> <span class="hint">or use ← → on your keyboard</span></div>
         </div></div>
       </div>
@@ -324,7 +333,7 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
       <div class="slide__inner"><article class="card">
         <header class="card__head">
           <div class="when"><span class="when__day">Wednesday</span><span class="when__date">Nov 4</span><span class="when__count"></span></div>
-          <div class="tags"><span class="tag tag--kind">Maintenance</span><span class="tag">Confirmed: "next week"</span></div>
+          <div class="tags"><span class="tag tag--kind">Maintenance</span><span class="tag">Confirmed: "next week"</span><span class="tag tag--done">Delivered</span></div>
           <h2>The 8th anniversary patch and five quick fixes</h2>
           <a class="out" href="https://thejunglewalrus.github.io/kr-patch-november-4-2026/patch-2026-11-04.html#update"><span class="out__kicker">Patch notes are out &middot; English translation</span><span class="out__title">Read the full Nov 4 update</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </header>
@@ -334,7 +343,14 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
           <li><span><b>Mount summon animation removed:</b> no more whistling!</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=8231s" aria-label="Watch at 2:17:11 in the broadcast VOD">2:17:11</a></span></li>
           <li><span><b>Arkland</b>, a new 8th anniversary island: with community memes reworked into stories, a 9-square bingo board that expands with rewards and a "special place".</span><span class="src"><span class="who">Speaker unclear</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=8510s" aria-label="Watch at 2:21:50 in the broadcast VOD">2:21:50</a></span></li>
           <li><span><b>Eternal avatar and Weapon Chests</b> from the apology coupon become usable on Guardian Knight and Dimensionalist (likely KR only).</span><span class="src"><span class="who">Coupon slide</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=9107s" aria-label="Watch at 2:31:47 in the broadcast VOD">2:31:47</a></span></li>
+        </ul>
+        <div class="since"><ul class="promises">
+          <li><span><b>Shipped on the day.</b> Mounts summon instantly, and swapping mounts keeps the movement-skill cooldown. The two summoning motions sold in the Prestige Shop were refunded.</span></li>
+          <li><span><b>Battle items</b>: different battle items no longer share a cooldown. The same item (normal, Splendid, bound) still does.</span></li>
+          <li><span><b>Paradise</b> got Auto Restore: it keeps attempting until the next stage or until your materials run out.</span></li>
+          <li><span><b>Spooky Arkland</b> opened north of Pleccia with the 3 x 3 bingo board, until the Dec 2 maintenance.</span></li>
         </ul></div>
+        </div>
         <p class="read">Small fixes, and that is the point: a little snack to start building trust.</p>
       </article></div>
     </section>
@@ -343,14 +359,23 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
       <div class="slide__inner"><article class="card">
         <header class="card__head">
           <div class="when"><span class="when__day">Friday</span><span class="when__date">Nov 6</span><span class="when__count"></span></div>
-          <div class="tags"><span class="tag tag--kind">Broadcast</span><span class="tag">Confirmed: "next week's Friday"</span></div>
+          <div class="tags"><span class="tag tag--kind">Broadcast</span><span class="tag">Confirmed: "next week's Friday"</span><span class="tag tag--done">Delivered</span></div>
           <h2>8th anniversary broadcast, Lee's first as director</h2>
           <a class="out" href="https://thejunglewalrus.github.io/kr-patch-november-4-2026/patch-2026-11-04.html#broadcast"><span class="out__kicker">Notice is out &middot; English translation</span><span class="out__title">Broadcast time in your timezone</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </header>
         <div class="card__body"><ul class="promises">
           <li><span><b>Lee hosts</b> the anniversary broadcast, the day before the 8th anniversary itself, with the anniversary rewards.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=9153s" aria-label="Watch at 2:32:33 in the broadcast VOD">2:32:33</a></span></li>
           <li><span><b>The contest avatar</b> is revealed during the anniversary broadcast.</span><span class="src"><span class="who who--jeon">Jeon</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=8350s" aria-label="Watch at 2:19:10 in the broadcast VOD">2:19:10</a></span></li>
+        </ul>
+        <div class="since"><ul class="promises">
+          <li><span><b>"It's not a reset."</b> Lee hosted alone, 47 minutes. Your progress moves into a new slot-based system that keeps its value for at least a year, and a top bracelet lands at the top of it.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=G5Yd4BfblEI&amp;t=1916s" aria-label="Watch at 0:31:56 in the Nov 6 broadcast VOD">0:31:56</a></span></li>
+          <li><span><b>The six-character limit, answered:</b> from the winter update, characters past your six earn gold in end content, all of it bound.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=G5Yd4BfblEI&amp;t=3387s" aria-label="Watch at 0:56:27 in the Nov 6 broadcast VOD">0:56:27</a></span></li>
+          <li><span><b>Gems go roster-wide.</b> Bound level 8 gems: keep them, or turn them into tradable level 7s.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=G5Yd4BfblEI&amp;t=1916s" aria-label="Watch at 0:31:56 in the Nov 6 broadcast VOD">0:31:56</a></span></li>
+          <li><span><b>The World Boss</b>: once a week, queued through a menu, random teams racing on damage.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=G5Yd4BfblEI&amp;t=2647s" aria-label="Watch at 0:44:07 in the Nov 6 broadcast VOD">0:44:07</a></span></li>
+          <li><span><b>Dates, finally:</b> LOA ON Winter on Sat Dec 19 at KINTEX, pre-registration on Dec 2.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=G5Yd4BfblEI&amp;t=3904s" aria-label="Watch at 1:05:04 in the Nov 6 broadcast VOD">1:05:04</a></span></li>
+          <li><span><b>The contest avatar</b>, "The Beginning of Change", was shown, with a matching mount and pet. No change for Kazeros Extreme.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=G5Yd4BfblEI&amp;t=4181s" aria-label="Watch at 1:09:41 in the Nov 6 broadcast VOD">1:09:41</a></span></li>
         </ul></div>
+        </div>
         <p class="read">His first broadcast in the chair. Watch the tone more than the rewards: does he keep giving dates?</p>
       </article></div>
     </section>
@@ -360,7 +385,7 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
       <div class="slide__inner"><article class="card">
         <header class="card__head">
           <div class="when"><span class="when__day">Wednesday</span><span class="when__date">Nov 18</span><span class="when__count"></span></div>
-          <div class="tags"><span class="tag tag--kind">Patch</span><span class="tag">Planned: "we will try to get it done by"</span></div>
+          <div class="tags"><span class="tag tag--kind">Patch</span><span class="tag">Planned: "we will try to get it done by"</span><span class="tag tag--part">Shipped, gaps grew</span></div>
           <h2>Multi-crit, support QOL, and a small balance patch</h2>
         </header>
         <div class="card__body"><ul class="promises">
@@ -369,7 +394,13 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
           <li><span><b>Bard</b> Sonic Vibration and <b>Artist</b> Sunwell now last for the full duration after touching them once.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=4804s" aria-label="Watch at 1:20:04 in the broadcast VOD">1:20:04</a></span></li>
           <li><span><b>Paladin and Valkyrie</b> AP buff cooldowns are equaled, and <b>Brand</b> lasts about 50% longer.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=4804s" aria-label="Watch at 1:20:04 in the broadcast VOD">1:20:04</a></span></li>
           <li><span>These are targeted fixes. <b>The larger all-class balance patch</b> is saved for the winter update.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=5047s" aria-label="Watch at 1:24:07 in the broadcast VOD">1:24:07</a></span></li>
+        </ul>
+        <div class="since"><ul class="promises">
+          <li><span><b>It shipped on Nov 18,</b> and two days later Lee admitted it widened the gaps between classes, most of all between supports: "We will absolutely narrow them."</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=1796s" aria-label="Watch at 0:29:56 in the Nov 20 broadcast VOD">0:29:56</a></span></li>
+          <li><span><b>Why:</b> it was a slice of the Part 2 balance work pulled forward. The rest waits for the stat rework and lands with Part 2. Balance will be tuned to the latest raid, ahead of its release.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=1796s" aria-label="Watch at 0:29:56 in the Nov 20 broadcast VOD">0:29:56</a></span></li>
+          <li><span><b>Bard's attack-power reduction</b> (our best reading of a muddy word) is set to work per party in Part 2, and support floors go up while ceilings come down.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=1796s" aria-label="Watch at 0:29:56 in the Nov 20 broadcast VOD">0:29:56</a></span></li>
         </ul></div>
+        </div>
         <p class="read">The first real test of the new director. "About 10%" was said out loud, not shown on a slide, so check the numbers on patch day.</p>
       </article></div>
     </section>
@@ -379,7 +410,7 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
       <div class="slide__inner"><article class="card">
         <header class="card__head">
           <div class="when"><span class="when__day">Friday</span><span class="when__date">Nov 20</span><span class="when__count"></span></div>
-          <div class="tags"><span class="tag tag--kind">Broadcast</span><span class="tag">Confirmed date</span></div>
+          <div class="tags"><span class="tag tag--kind">Broadcast</span><span class="tag">Confirmed date</span><span class="tag tag--done">Delivered</span></div>
           <h2>Part 2 systems broadcast: the growth transfer in full</h2>
         </header>
         <div class="card__body"><ul class="promises">
@@ -387,8 +418,51 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
           <li><span><b>Already shown on Oct 29:</b> honing moves to the slot, gems go roster-wide with upper levels expanded, cards become codex-based; ability stones, Karma, and quality are removed with compensation.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=6256s" aria-label="Watch at 1:44:16 in the broadcast VOD">1:44:16</a></span></li>
           <li><span><b>Bracelets:</b> a maxed bracelet (about 20% DPS) will transfer over as a maxed slot. Anything below max is the open question; Lee concedes it "may fall short of players' expectations."</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=6748s" aria-label="Watch at 1:52:28 in the broadcast VOD">1:52:28</a></span></li>
           <li><span><b>The gem cap:</b> how high the expanded gem levels go was not fixed.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=6456s" aria-label="Watch at 1:47:36 in the broadcast VOD">1:47:36</a></span></li>
+        </ul>
+        <div class="since"><ul class="promises">
+          <li><span><b>Combat Power becomes the number that matters.</b> Rewards are paid by it; entry needs Combat Power and item level.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=2204s" aria-label="Watch at 0:36:44 in the Nov 20 broadcast VOD">0:36:44</a></span></li>
+          <li><span><b>16 slots, 3 of them new</b> (Belt, Halidom, Sigil). Gear is looted and polished, not crafted. Honing moves to the slot and no longer raises item level.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=2852s" aria-label="Watch at 0:47:32 in the Nov 20 broadcast VOD">0:47:32</a></span></li>
+          <li><span><b>No normal gear loses item level</b> at the transfer. Pieces at +20 and up gain 10; +24 and +25 gain 15.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=4402s" aria-label="Watch at 1:13:22 in the Nov 20 broadcast VOD">1:13:22</a></span></li>
+          <li><span><b>Bracelets, answered:</b> your one best bracelet becomes a scroll for the new Sigil slot, in 21 grades. Grade 1 maxes the slot; a bracelet worth about 10% damage or less is grade 21.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=5070s" aria-label="Watch at 1:24:30 in the Nov 20 broadcast VOD">1:24:30</a></span></li>
+          <li><span><b>The gem cap, answered:</b> three level 10 gems make level 1 of a new top gem. This winter's cap is its level 2, six level 10s in all.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=5843s" aria-label="Watch at 1:37:23 in the Nov 20 broadcast VOD">1:37:23</a></span></li>
+          <li><span><b>Also cut:</b> every rune, three of the six combat stats (a new one, Prowess, joins), and the Auction House, for now.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=6123s" aria-label="Watch at 1:42:03 in the Nov 20 broadcast VOD">1:42:03</a></span></li>
+          <li><span><b>Held back:</b> one more growth system, for front-liners, revealed at LOA ON. Cards were not mentioned.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=4214s" aria-label="Watch at 1:10:14 in the Nov 20 broadcast VOD">1:10:14</a></span></li>
         </ul></div>
+        </div>
         <p class="read">They are gentle parenting the whales to be ready for a soft reset.</p>
+      </article></div>
+    </section>
+
+    <section class="slide slide--right" id="nov25" data-scene="03-rope-bridge" data-date="2026-11-25" data-label="Nov 25" data-mark="date">
+      <div class="slide__inner"><article class="card">
+        <header class="card__head">
+          <div class="when"><span class="when__day">Wednesday</span><span class="when__date">Nov 25</span><span class="when__count"></span></div>
+          <div class="tags"><span class="tag tag--kind">Notice</span><span class="tag">Promised Nov 20</span><span class="tag tag--part">Out, no prices</span></div>
+          <h2>The transfer notice, in writing</h2>
+          <a class="out" href="https://thejunglewalrus.github.io/kr-patch-november-25-2026/patch-2026-11-25.html"><span class="out__kicker">Notice is out &middot; English translation</span><span class="out__title">Read the Part 2 transfer notice</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </header>
+        <div class="card__body"><ul class="promises">
+          <li><span><b>Every transfer table from Nov 20</b> went into one notice: gear, accessories, engravings, gems, combat, lifeskills, sailing, content and the Stronghold.</span></li>
+          <li><span><b>Still missing:</b> what the tokens buy and at what rate (it says only "a set ratio"), and the Quality and Karma payouts. Those wait for the update notes.</span></li>
+          <li><span><b>Edited since.</b> Dec 7: characters past your six now earn bound gold without waiting for the six to finish. Dec 8: the line saying each armor piece converts on its own item level was pulled as a misprint, with no replacement yet.</span></li>
+        </ul></div>
+        <p class="read">It still looks like a soft reset, but we're still waiting on the official numbers and crowdsourced drop rates.</p>
+      </article></div>
+    </section>
+
+    <section class="slide slide--right" id="dec2" data-scene="03-rope-bridge" data-date="2026-12-02" data-label="Dec 2" data-mark="date">
+      <div class="slide__inner"><article class="card">
+        <header class="card__head">
+          <div class="when"><span class="when__day">Wednesday</span><span class="when__date">Dec 2</span><span class="when__count"></span></div>
+          <div class="tags"><span class="tag tag--kind">Pre-registration</span><span class="tag">Promised Nov 6</span><span class="tag tag--done">Delivered</span></div>
+          <h2>Part 2 gets a name and a date</h2>
+          <a class="out" href="https://thejunglewalrus.github.io/kr-patch-december-2-2026/patch-2026-12-02.html"><span class="out__kicker">Notice is out &middot; English translation</span><span class="out__title">Read the pre-registration notice</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </header>
+        <div class="card__body"><ul class="promises">
+          <li><span><b>"War of the Gods" updates on Wed Dec 23.</b> Pre-registration runs until that maintenance; the reward coupon works from Dec 23 to Mar 17.</span></li>
+          <li><span><b>The name event</b> (PICK THE NAME) takes entries until Dec 16, and pre-registering adds one entry ticket. Per Nov 6: results Dec 16, won names usable Dec 23.</span></li>
+        </ul></div>
+        <div class="card__end"></div>
       </article></div>
     </section>
 
@@ -404,16 +478,54 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
           <li><span><b>A new class in December.</b> The name slipped on air (heard as a female Sharpshooter; unofficial but confirmed from reactions).</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=5146s" aria-label="Watch at 1:25:46 in the broadcast VOD">1:25:46</a></span></li>
           <li><span><b>A winter-concept avatar</b> in early December.</span><span class="src"><span class="who who--jeon">Jeon</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=8350s" aria-label="Watch at 2:19:10 in the broadcast VOD">2:19:10</a></span></li>
           <li><span><b>LOA ON Winter</b> comes before the winter update. No date was given.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=4636s" aria-label="Watch at 1:17:16 in the broadcast VOD">1:17:16</a></span></li>
+        </ul>
+        <div class="since"><ul class="promises">
+          <li><span><b>LOA ON Winter now has a date:</b> Sat Dec 19. See that stop.</span></li>
+          <li><span><b>The new class and the winter avatar:</b> neither is in the Nov 25 or Dec 2 notices, and neither came up on Nov 6 or Nov 20. Still open.</span></li>
         </ul></div>
+        </div>
         <p class="read">If Part 2 isn't announced in full at LOA ON Winter it's an insane disappointment. That is the major test for Lee's leadership.</p>
       </article></div>
     </section>
 
-    <section class="slide slide--right" id="winter" data-scene="04-clifftop" data-label="Winter" data-mark="window">
+    <section class="slide slide--right" id="dec16" data-scene="04-clifftop" data-date="2026-12-16" data-label="Dec 16" data-mark="date">
       <div class="slide__inner"><article class="card">
         <header class="card__head">
-          <div class="when"><span class="when__day">After LOA ON</span><span class="when__date">Winter update</span></div>
-          <div class="tags"><span class="tag tag--kind">Update</span><span class="tag">"Winter", December after LOA ON</span></div>
+          <div class="when"><span class="when__day">Wednesday</span><span class="when__date">Dec 16</span><span class="when__count"></span></div>
+          <div class="tags"><span class="tag tag--west">West</span><span class="tag tag--kind">Deadline</span><span class="tag">Amazon, Dec 4</span></div>
+          <h2>Last call for the West's catch-up events</h2>
+        </header>
+        <div class="card__body"><ul class="promises">
+          <li><span><b>Powerpass sales end.</b> The paid pass takes a character to item level 1660.</span></li>
+          <li><span><b>Two free Powerpasses</b> (one for any class, one for Dimensionalist only) must be claimed and used by Dec 16.</span></li>
+          <li><span><b>Jump-Up Boost and Rapid Growth</b> stop taking a character. Both events keep running to Jan 20, so pick yours before this maintenance.</span></li>
+          <li><span><b>In Korea</b> the same day: name-event results, and pre-registration entry tickets close.</span></li>
+        </ul></div>
+        <div class="card__end"></div>
+      </article></div>
+    </section>
+
+    <section class="slide slide--right" id="dec19" data-scene="04-clifftop" data-date="2026-12-19" data-label="Dec 19" data-mark="date">
+      <div class="slide__inner"><article class="card">
+        <header class="card__head">
+          <div class="when"><span class="when__day">Saturday</span><span class="when__date">Dec 19</span><span class="when__count"></span></div>
+          <div class="tags"><span class="tag tag--kind">Showcase</span><span class="tag">Confirmed Nov 6</span></div>
+          <h2>LOA ON Winter</h2>
+        </header>
+        <div class="card__body"><ul class="promises">
+          <li><span><b>KINTEX Exhibition Center 2, Ilsan,</b> up to 3,000 players, with a concert and hands-on events before the main show. Paid tickets from Dec 11 on Ticketlink, for accounts with a 1720+ character.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=7002s" aria-label="Watch at 1:56:42 in the Nov 20 broadcast VOD">1:56:42</a></span></li>
+          <li><span><b>The held-back growth system</b>: long-term, built for front-liners, and arriving with the new raid, not with Part 2.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=4214s" aria-label="Watch at 1:10:14 in the Nov 20 broadcast VOD">1:10:14</a></span></li>
+          <li><span><b>"Some more surprising things"</b> are still to come, he said on Nov 20. Nov 6 also promised a new mascot.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=7002s" aria-label="Watch at 1:56:42 in the Nov 20 broadcast VOD">1:56:42</a></span></li>
+        </ul></div>
+        <p class="read">This is the make-or-break day. We need to be recognized in the West, and hopefully there's a global TFM announcement.</p>
+      </article></div>
+    </section>
+
+    <section class="slide slide--right" id="winter" data-scene="04-clifftop" data-date="2026-12-23" data-label="Dec 23" data-mark="date">
+      <div class="slide__inner"><article class="card">
+        <header class="card__head">
+          <div class="when"><span class="when__day">Wednesday</span><span class="when__date">Dec 23</span><span class="when__count"></span></div>
+          <div class="tags"><span class="tag tag--kind">Update</span><span class="tag">"Winter", December after LOA ON</span><span class="tag tag--done">Dated Dec 2</span></div>
           <h2>The Sea of Aldebaran</h2>
         </header>
         <div class="card__body">
@@ -426,6 +538,10 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
             <li><span><b>Rasamoa</b>, capital of the Holy Sacrian Empire and the last great city; the story's subtitle is "War of the Gods".</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=7288s" aria-label="Watch at 2:01:28 in the broadcast VOD">2:01:28</a></span></li>
             <li><span><b>Companions:</b> an AI party of Arkesia NPCs with dealer and support roles, earned through Adventurer Requests, not gacha. With them come Guardian Frontier and Companion Expedition.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=7361s" aria-label="Watch at 2:02:41 in the broadcast VOD">2:02:41</a></span></li>
           </ul>
+          <div class="since"><ul class="promises">
+            <li><span><b>Korea's update has a date:</b> "War of the Gods" on Wed Dec 23. Korea's patch notes that day should bring the first real numbers: token rates, payouts, prices.</span></li>
+            <li><span><b>The West calls it The Gods Collide,</b> starting Jan 20, 2027, in phases. See that stop.</span></li>
+          </ul></div>
         </div>
         <p class="read">It's extremely important to keep the world feeling like an MMO by adding MMO features and if these land well they could pull players back in.</p>
       </article></div>
@@ -445,8 +561,32 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
           <li><span><b>Support dependence comes down:</b> the support share of party damage gets reduced, and the method lands with this update.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=4769s" aria-label="Watch at 1:19:29 in the broadcast VOD">1:19:29</a></span></li>
           <li><span><b>A large UI overhaul</b> and some graphics improvements; many requested fixes are tied to the UI work.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=8129s" aria-label="Watch at 2:15:29 in the broadcast VOD">2:15:29</a></span></li>
           <li><span><b>The Legendary avatar</b> arrives with the update, plus one more dye area, and dyeing no longer whitens other parts.</span><span class="src"><span class="who who--jeon">Jeon</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=8350s" aria-label="Watch at 2:19:10 in the broadcast VOD">2:19:10</a></span></li>
+        </ul>
+        <div class="since"><ul class="promises">
+          <li><span><b>The daily loop, in writing</b> (Amazon's Dec 4 Part 2 article): Chaos Dungeon, Chaos Gate, Kurzan Front, Ebony Cube and Primal Island are removed; Chaos Rift, Guardian Raid and Haal's Hourglass move into a new daily system.</span></li>
+          <li><span><b>Gold</b> comes only from end content: the Shadow Raids and Horizon Cathedral. Older raids stop paying gold.</span></li>
+          <li><span><b>Supports</b>: floors up, ceilings down, and support Combat Power scored like a DPS's (Nov 20).</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=2204s" aria-label="Watch at 0:36:44 in the Nov 20 broadcast VOD">0:36:44</a></span></li>
         </ul></div>
+        </div>
         <p class="read">This is gonna be a major change that could be fantastic or terrible depending on implementation.</p>
+      </article></div>
+    </section>
+
+    <section class="slide slide--right" id="jan20" data-scene="04-clifftop" data-date="2027-01-20" data-label="Jan 20" data-mark="date">
+      <div class="slide__inner"><article class="card">
+        <header class="card__head">
+          <div class="when"><span class="when__day">Wednesday</span><span class="when__date">Jan 20, 2027</span><span class="when__count"></span></div>
+          <div class="tags"><span class="tag tag--west">West</span><span class="tag tag--kind">Update</span><span class="tag">Smilegate, Dec 4</span></div>
+          <h2>The Gods Collide reaches NA and EU</h2>
+          <a class="out" href="https://lostarkglobal.game.onstove.com/teaser"><span class="out__kicker">Smilegate's global teaser</span><span class="out__title">See The Gods Collide</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </header>
+        <div class="card__body"><ul class="promises">
+          <li><span><b>Rolling out in phases from Jan 20:</b> new waters and continents, a major addition to the main story, new raids. Four weeks after Korea.</span></li>
+          <li><span><b>The Part 2 systems have no Western date.</b> Amazon, Dec 4: "We can't share a release date." Everything points at Jan 20, but nobody official has written it.</span></li>
+          <li><span><b>Smilegate takes over as publisher</b> in early 2027. Your account, characters and wallet carry over; claim your mail before the switch.</span></li>
+          <li><span><b>Same day:</b> Jump-Up Boost and Rapid Growth end, and the newsletter reward coupons arrive.</span></li>
+        </ul></div>
+        <p class="read">I would expect the Part 2 systems and the TBA female Sharpshooter to land on this day.</p>
       </article></div>
     </section>
 
@@ -463,12 +603,20 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
           <li><span><b>A roster-level safety net</b> ("adjusting the root class") is being examined; cost and complexity are the hold-ups.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=5194s" aria-label="Watch at 1:26:34 in the broadcast VOD">1:26:34</a></span></li>
           <li><span><b>Ark Grid cores</b> get simplified later. Nothing changes this winter, and Astrogem is kept to appease whales...</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=6332s" aria-label="Watch at 1:45:32 in the broadcast VOD">1:45:32</a></span></li>
           <li><span><b>Server transfers</b> were not mentioned.</span></li>
+        </ul>
+        <div class="since"><ul class="promises">
+          <li><span><b>Part 2 is dated:</b> Dec 23 in Korea; Jan 20 in the West for The Gods Collide, with no date yet for the systems.</span></li>
+          <li><span><b>The six-character limit, answered Nov 6:</b> characters past your six earn bound gold in end content.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=G5Yd4BfblEI&amp;t=3387s" aria-label="Watch at 0:56:27 in the Nov 6 broadcast VOD">0:56:27</a></span></li>
+          <li><span><b>Server transfers are being prepared</b> (Nov 20). Notice "soon", no date.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=7002s" aria-label="Watch at 1:56:42 in the Nov 20 broadcast VOD">1:56:42</a></span></li>
+          <li><span><b>Cards:</b> in Amazon's Dec 4 article they apply automatically from your collection, with nothing to equip.</span></li>
+          <li><span><b>Still no word</b> on the roster safety net or Ark Grid cores.</span></li>
         </ul></div>
-        <p class="read">Most of these were on Oct 16's list too.</p>
+        </div>
+        <div class="card__end"></div>
       </article></div>
     </section>
 
-    <section class="slide slide--left" id="summer" data-scene="05-hot-spring" data-label="2027" data-mark="window">
+    <section class="slide slide--left" id="summer" data-scene="05-hot-spring" data-label="Summer" data-mark="window">
       <div class="slide__inner"><article class="card">
         <header class="card__head">
           <div class="when"><span class="when__day">Window</span><span class="when__date">Summer 2027</span></div>
@@ -479,7 +627,12 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
           <li><span><b>A new type of top-end raid</b> next summer, "a level above the Shadow Raid".</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=3655s" aria-label="Watch at 1:00:55 in the broadcast VOD">1:00:55</a></span></li>
           <li><span><b>Four raids a year, three months apart:</b> Middle Raids A and B between the summer and winter Shadow Raids.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=3655s" aria-label="Watch at 1:00:55 in the broadcast VOD">1:00:55</a></span></li>
           <li><span><b>No new class next summer;</b> a maintenance period for aged classes instead.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=5176s" aria-label="Watch at 1:26:16 in the broadcast VOD">1:26:16</a></span></li>
+        </ul>
+        <div class="since"><ul class="promises">
+          <li><span><b>Added on Nov 20:</b> the first honing expansion comes next summer. After it, only +25 can move on to the next stage (he did not say whether that is per slot).</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=3784s" aria-label="Watch at 1:03:04 in the Nov 20 broadcast VOD">1:03:04</a></span></li>
+          <li><span><b>Gear turns over every summer</b> (the left side of the screen), accessories every winter. Ella Stage 5 for the Sidereal weapon is also planned for summer 2027.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=2852s" aria-label="Watch at 0:47:32 in the Nov 20 broadcast VOD">0:47:32</a></span></li>
         </ul></div>
+        </div>
         <div class="card__end"></div>
       </article></div>
     </section>
@@ -492,8 +645,9 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
         </header>
         <div class="credits">
           <div><h3>The broadcast</h3><p>Smilegate's live broadcast "Is Lost Ark OK as it is?", Oct 29, 2026: <a href="https://www.youtube.com/watch?v=_eH-NBn1LNU">the VOD</a> and the <a href="https://lostark.game.onstove.com/News/Notice/Views/13579">official notice</a>.</p></div>
-          <div><h3>About this page</h3><p>Translated and read by thejunglewalrus from the Korean broadcast. Thanks to wineblue, Memorizer and ohbenjitv, who translated it live. Updated Oct 30, 2026.</p></div>
-          <div><h3>Watch the breakdown</h3><p>Live on <a href="https://www.twitch.tv/thejunglewalrus">twitch.tv/thejunglewalrus</a>. In chat: <b>!roadtowinter</b>.</p></div>
+          <div><h3>Since then</h3><p>The 8th anniversary broadcast, Nov 6: <a href="https://www.youtube.com/watch?v=G5Yd4BfblEI">the VOD</a>. The Part 2 growth broadcast, Nov 20: <a href="https://www.youtube.com/watch?v=xgjuGnoQl0o">the VOD</a>. Our English translations of the <a href="https://thejunglewalrus.github.io/kr-patch-november-4-2026/patch-2026-11-04.html">Nov 4 patch</a>, the <a href="https://thejunglewalrus.github.io/kr-patch-november-25-2026/patch-2026-11-25.html">Nov 25 transfer notice</a> and the <a href="https://thejunglewalrus.github.io/kr-patch-december-2-2026/patch-2026-12-02.html">Dec 2 pre-registration</a>. For the West: Amazon's <a href="https://www.playlostark.com/en-us/news/articles/part-2-changes-gear-growth-systems">Part 2 article</a> (Dec 4) and Smilegate's <a href="https://lostarkglobal.game.onstove.com/teaser">The Gods Collide teaser</a>.</p></div>
+          <div><h3>About this page</h3><p>Translated and read by thejunglewalrus from the Korean broadcasts. Thanks to wineblue, Memorizer and ohbenjitv, who translated them live. Updated Dec 10, 2026.</p></div>
+          <div><h3>Watch the breakdown</h3><p>Live on <a href="https://www.twitch.tv/thejunglewalrus">twitch.tv/thejunglewalrus</a>. In chat: <b>!roadtowinter</b>. On YouTube: <a href="https://youtu.be/AiP75KNL6mM">Honing won't raise your item level - Lost Ark's new Direction</a> (the Nov 20 broadcast) and <a href="https://youtu.be/FwvXNEFXV1g">Smilegate Finally Showed Up for the West</a> (The Gods Collide).</p></div>
           <div class="only-stage"><a class="start" href="#start" data-go="0">Back to the start</a></div>
         </div>
         <div class="card__end"></div>
@@ -528,7 +682,7 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
     const [y, m, d] = s.dataset.date.split('-').map(Number);
     const days = Math.round((Date.UTC(y, m - 1, d) - today) / 864e5);
     const c = s.querySelector('.when__count');
-    if (days < 0) { s.classList.add('is-past'); if (c) c.textContent = 'Due, check back'; return; }
+    if (days < 0) { s.classList.add('is-past'); if (c) c.textContent = s.querySelector('.since, .tag--done, .tag--part') ? 'Done' : 'Due, check back'; return; }
     if (c) c.textContent = days === 0 ? 'Today' : days === 1 ? 'Tomorrow' : `In ${days} days`;
     if (nextIdx < 0) { nextIdx = i; nextDays = days; }
   });
