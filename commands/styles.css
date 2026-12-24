@@ -100,6 +100,13 @@ main {
   margin-top: 3rem;
 }
 
+/* Long web addresses must wrap, and phones stack trigger over description. */
+.cmd-desc { overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  .cmd-table tr, .cmd-table td { display: block; width: auto; }
+  .cmd-trigger-cell { white-space: normal; }
+}
+
 /* payout sub-tables inside command rows */
 .payout-table {
   margin: 0.55rem 0 0;
