@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jump-Up Boost + Rapid Growth: one character or two? · Lost Ark</title>
-<meta name="description" content="Lost Ark West catch-up events: put both on one character, or split them for two 1700s. Pick by December 16.">
+<title>Jump-Up Boost + Rapid Growth: sign-up is closed · Lost Ark</title>
+<meta name="description" content="Lost Ark West catch-up events: sign-up closed on Dec 16, 2026. Both events are listed to end Jan 20, 2027.">
 <link rel="icon" href="https://thejunglewalrus.github.io/favicon.svg">
 <style>
 :root {
@@ -19,32 +19,11 @@ main { max-width: 980px; margin: auto; padding: 72px 24px 110px; }
 .kicker { margin: 0 0 12px; color: var(--gold); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }
 h1 { margin: 0; font: 400 clamp(34px, 5vw, 54px)/1.08 Georgia, serif; letter-spacing: -.02em; }
 .lead { color: var(--muted); max-width: 640px; margin: 16px 0 0; }
-.dates { display: flex; flex-wrap: wrap; gap: 10px; margin: 26px 0 0; padding: 0; list-style: none; }
-.dates li { border: 1px solid var(--line); background: var(--panel); border-radius: 6px; padding: 8px 14px; font-size: 14px; }
-.dates b { color: var(--gold); font-weight: 600; }
-
-.start { margin: 46px auto 0; max-width: 520px; text-align: center; background: var(--raised); border: 1px solid var(--gold); border-radius: 10px; padding: 18px 22px; }
-.start h2 { margin: 0; font: 400 24px/1.25 Georgia, serif; }
-.start p { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
-.fork { position: relative; height: 46px; }
-.fork::before { content: ""; position: absolute; left: 50%; top: 0; height: 22px; border-left: 2px solid var(--line); }
-.fork::after { content: ""; position: absolute; left: 25%; right: 25%; top: 22px; height: 24px; border: 2px solid var(--line); border-bottom: 0; border-radius: 8px 8px 0 0; }
-
-.paths { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: start; }
-.path { background: var(--panel); border: 1px solid var(--line); border-top: 4px solid var(--c); border-radius: 10px; padding: 20px 22px 22px; }
-.path.one { --c: var(--green); } .path.two { --c: var(--blue); }
-.path .tag { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--bg); background: var(--c); border-radius: 4px; padding: 2px 8px; }
-.path h3 { margin: 10px 0 2px; font: 400 26px/1.2 Georgia, serif; }
-.path .who { margin: 0 0 14px; color: var(--muted); font-size: 14px; }
-.path ol { margin: 0; padding: 0; list-style: none; counter-reset: s; }
-.path li { counter-increment: s; position: relative; padding: 0 0 14px 40px; }
-.path li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--c); color: var(--c); font: 700 13px/22px 'Segoe UI', sans-serif; text-align: center; }
-.path li:not(:last-child)::after { content: ""; position: absolute; left: 12px; top: 28px; bottom: 2px; border-left: 2px solid var(--line); }
-.path li b { color: var(--text); }
-.path li span { display: block; color: var(--muted); font-size: 14px; }
-.result { margin-top: 4px; padding: 10px 14px; border-radius: 6px; background: var(--raised); font-weight: 600; }
-.result::before { content: "→ "; color: var(--c); }
-.warn { margin-top: 12px; font-size: 14px; color: var(--red); }
+.notice { margin-top: 24px; background: var(--raised); border: 1px solid var(--gold); border-radius: 10px; padding: 16px 20px; }
+.notice p { margin: 0; }
+.notice p + p { margin-top: 8px; }
+.notice b { color: var(--gold-bright); font-weight: 600; }
+[hidden] { display: none !important; }
 
 .rules { margin-top: 34px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 20px 24px; }
 .rules h2 { margin: 0 0 10px; font: 400 22px/1.2 Georgia, serif; color: var(--gold); }
@@ -52,10 +31,10 @@ h1 { margin: 0; font: 400 clamp(34px, 5vw, 54px)/1.08 Georgia, serif; letter-spa
 .rules li { margin: 6px 0; }
 .src { margin-top: 26px; color: var(--muted); font-size: 13px; }
 
-@media (max-width: 720px) {
-  .paths { grid-template-columns: 1fr; }
-  .fork { display: none; }
-  .start { margin-bottom: 22px; }
+@media (max-width: 480px) {
+  main { padding: 58px 18px 90px; }
+  h1 { font-size: 30px; }
+  .notice { margin-top: 18px; padding: 14px 16px; font-size: 15px; }
 }
 </style>
 </head>
@@ -124,61 +103,37 @@ h1 { margin: 0; font: 400 clamp(34px, 5vw, 54px)/1.08 Georgia, serif; letter-spa
 </style>
 <main>
   <p class="kicker">Lost Ark West · catch-up events</p>
-  <h1>Jump-Up Boost + Rapid Growth:<br>one character or two?</h1>
-  <p class="lead">Both events take a character at item level 1660 and pay out milestones up to 1720. A Powerpass gets you to 1660, and right now there are two free ones: one for any class, one for a Dimensionalist.</p>
-  <ul class="dates">
-    <li><b>Dec 16, 2026</b> · last day to pick your characters</li>
-    <li><b>Jan 20, 2027</b> · both events end</li>
-  </ul>
+  <h1>Jump-Up Boost + Rapid Growth</h1>
 
-  <div class="start">
-    <h2>How many characters do you want?</h2>
-    <p>Not sure? Go with one.</p>
+  <div class="notice" data-during>
+    <p><b>Sign-up closed on December 16, 2026.</b> Both events are listed to end on <b>January 20, 2027</b>.</p>
+    <p><b>Claim your rewards and mail before maintenance starts on Sunday, January 17 (Pacific).</b> The game is down from then for the move to Smilegate.</p>
   </div>
-  <div class="fork" aria-hidden="true"></div>
-
-  <div class="paths">
-    <section class="path one">
-      <span class="tag">Simplest</span>
-      <h3>One character</h3>
-      <p class="who">New or coming back and just want to play.</p>
-      <ol>
-        <li><b>Powerpass a character to 1660.</b></li>
-        <li><b>Select it for both events before Dec 16.</b><span>Jump-Up Boost is in Mokoko Base Camp. Do Rapid Growth while it's still under 1700.</span></li>
-        <li><b>Play it up the milestones.</b><span>Both events reward you at each item level step, up to 1720.</span></li>
-      </ol>
-      <p class="result">One character, both events' rewards.</p>
-    </section>
-
-    <section class="path two">
-      <span class="tag">Roster</span>
-      <h3>Two characters</h3>
-      <p class="who">Uses both free Powerpasses. More steps, and the order matters.</p>
-      <ol>
-        <li><b>Powerpass character A and select it for Jump-Up Boost.</b><span>Finish Mokoko Base Camp on A. Its karma stays on A.</span></li>
-        <li><b>Claim the material box on A.</b><span>Before you switch.</span></li>
-        <li><b>Powerpass character B. Don't hone it.</b></li>
-        <li><b>Move Jump-Up Boost to B.</b><span>That's your one character change. The event shop moves with it.</span></li>
-        <li><b>Select Rapid Growth on B and accept its rewards.</b><span>B has to be under 1700, and don't hone it before you accept.</span></li>
-        <li><b>Push B on both events.</b></li>
-      </ol>
-      <p class="result">Two 1700 characters.</p>
-      <p class="warn">Do all six steps in one sitting, before December 16th. It takes about 20 minutes.</p>
-    </section>
+  <div class="notice" data-after hidden>
+    <p><b>These events are over.</b> Jump-Up Boost and Rapid Growth ended on January 20, 2027, and sign-up closed on December 16, 2026.</p>
   </div>
 
-  <section class="rules">
-    <h2>Rules that trip people up</h2>
+  <section class="rules" data-during>
+    <h2>If you signed up</h2>
     <ul>
-      <li>Rapid Growth only takes a character from 1660 up to 1700.</li>
-      <li>Jump-Up Boost: one character per account, with one change allowed.</li>
-      <li>Honing B before you accept Rapid Growth is the easy mistake on the two-character path.</li>
-      <li>Unclaimed event rewards are mailed when the events end. Mail doesn't carry over the publisher switch to Smilegate, so claim everything as you go.</li>
+      <li>Both events reward you at item level steps up to 1720, so keep pushing that character before January 17.</li>
+      <li>Jump-Up Boost: milestones from 1670 to 1700, then on to 1720.</li>
+      <li>Rapid Growth: rewards at 1660, 1700, 1705, 1710, 1715 and 1720, including Order Astrogem chests.</li>
+      <li>Claim as you go. Unclaimed event rewards are mailed when the events end, which is after maintenance starts, and nobody has said how that mail will arrive.</li>
+      <li>Mail text doesn't carry over to Smilegate, and Amazon says to claim items waiting in your mail before maintenance starts.</li>
     </ul>
   </section>
 
-  <p class="src">Sources: <a href="https://www.playlostark.com/en-us/news/articles/dimensions-unbound-release-notes">Dimensions Unbound release notes</a> (event rules and dates), <a href="https://www.playlostark.com/en-us/news/articles/lost-ark-in-the-west">An Update on Lost Ark in the West</a> (mail and the publisher switch). Made by thejunglewalrus.</p>
+  <p class="src">Sources: <a href="https://www.playlostark.com/en-us/news/articles/dimensions-unbound-release-notes">Dimensions Unbound release notes</a> (event rules and dates), <a href="https://www.playlostark.com/en-us/news/articles/transition-key-dates">Transition key dates</a> (maintenance and mail). Made by thejunglewalrus.</p>
 </main>
+<script>
+  // Switches the page by itself once the events have ended (Jan 20, 2027, Pacific).
+  if (Date.now() >= Date.parse('2027-01-20T00:00:00-08:00')) {
+    document.querySelectorAll('[data-during]').forEach(function (el) { el.hidden = true; });
+    document.querySelectorAll('[data-after]').forEach(function (el) { el.hidden = false; });
+    document.title = 'Jump-Up Boost + Rapid Growth: the events are over · Lost Ark';
+  }
+</script>
 <a href="https://thejunglewalrus.github.io/" target="_blank" rel="noopener" class="jw-badge"
    title="More Lost Ark tools by Junglewalrus"
    aria-label="More Lost Ark tools by Junglewalrus">
