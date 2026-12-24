@@ -65,7 +65,7 @@ Every tool card (not translation tiles) carries exactly one status: a `data-stat
 | `data-status` | Pill | Use when |
 |---|---|---|
 | `current` | `<span class="pill pill-status pill-current">Current</span>` | It fits the servers on its region pill today. |
-| `season` | `<span class="pill pill-status pill-season">Season 3 only</span>` | It covers one season. Write the number on the card. |
+| `season` | `<span class="pill pill-status pill-season">Seasons 3 and 4</span>` | It covers only the seasons named. Write them on the card. |
 | `korea` | `<span class="pill pill-status pill-korea">Korea only</span>` | It now fits Korea's version of the game only. |
 | `archived` | `<span class="pill pill-status pill-archived">Archived</span>` | No longer updated. It stays on the hub, still opens, and sits last in its group. |
 
