@@ -31,7 +31,7 @@ JavaScript, API credentials, or a local server, including direct-file previews.
 Drop a new `<article>` into the relevant `<section>` in `index.html`. The skeleton:
 
 ```html
-<article class="card" data-mine="true" data-region="na-eu" data-kind="calculator">
+<article class="card" data-mine="true" data-status="current" data-region="na-eu" data-kind="calculator">
   <h3>Tool Name</h3>
   <p class="blurb">12-18 word description of what it does.</p>
   <div class="cta-row">
@@ -40,6 +40,7 @@ Drop a new `<article>` into the relevant `<section>` in `index.html`. The skelet
     </a>
   </div>
   <footer class="card-meta">
+    <span class="pill pill-status pill-current">Current</span>
     <span class="pill pill-mine">Mine</span>
     <span class="pill pill-region pill-naeu">NA / EU</span>
     <span class="pill pill-kind">Calculator</span>
@@ -56,6 +57,19 @@ Drop a new `<article>` into the relevant `<section>` in `index.html`. The skelet
 Pill classes available: `pill-mine`, `pill-region` + (`pill-naeu` | `pill-kr` | `pill-ru` | `pill-global`), `pill-kind`. The historical `pill-mine` is retained for compatibility but hidden by the current theme.
 
 Search matches all words against each article's text, including collapsed translation summaries. Category filtering treats `#translations` as the archive and the other sections as tools. Hidden sections disappear when no cards match; reset restores the complete directory. Featured shortcuts remain visible outside these filters.
+
+## Tool status
+
+Every tool card (not translation tiles) carries exactly one status: a `data-status` attribute and a matching first pill in `card-meta`. The pill's words are what players read, so colour is never the only signal.
+
+| `data-status` | Pill | Use when |
+|---|---|---|
+| `current` | `<span class="pill pill-status pill-current">Current</span>` | It fits the servers on its region pill today. |
+| `season` | `<span class="pill pill-status pill-season">Season 3 only</span>` | It covers one season. Write the number on the card. |
+| `korea` | `<span class="pill pill-status pill-korea">Korea only</span>` | It now fits Korea's version of the game only. |
+| `archived` | `<span class="pill pill-status pill-archived">Archived</span>` | No longer updated. It stays on the hub, still opens, and sits last in its group. |
+
+The owner decides status changes. Whoever releases a change that affects one (a season turnover, a Part 2 change reaching a region, a tool being retired) updates the card in the same release, along with the two featured links at the top if either stops being current.
 
 ## Adding a translation tile
 
