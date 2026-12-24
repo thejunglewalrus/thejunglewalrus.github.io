@@ -49,7 +49,7 @@
     document.getElementById('translations').scrollIntoView();
   }
   window.addEventListener('hashchange', followTranslationAnchor);
-  document.querySelector('.hero-note a').addEventListener('click', () => {
+  document.querySelector('.social-translations')?.addEventListener('click', () => {
     category = 'translations'; search.value = ''; region.value = 'all'; render();
   });
   document.getElementById('directory-controls').hidden = false;
