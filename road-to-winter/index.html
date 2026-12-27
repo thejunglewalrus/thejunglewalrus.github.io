@@ -191,7 +191,7 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
   .arrow--prev .arrow__label { left: 0; } .arrow--next .arrow__label { right: 0; }
   .arrow:hover .arrow__label, .arrow:focus-visible .arrow__label { opacity: 1; }
 
-  .rail { position: absolute; left: 50%; translate: -50% 0; bottom: 1.4rem; width: min(64rem, calc(100% - 3rem)); padding: .85rem 1.25rem .8rem; border-radius: 14px; background: var(--plate); border: 1px solid var(--plate-line); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: var(--shadow); }
+  .rail { position: absolute; left: 50%; translate: -50% 0; bottom: 1.4rem; width: min(74rem, calc(100% - 3rem)); padding: .85rem 1.25rem .8rem; border-radius: 14px; background: var(--plate); border: 1px solid var(--plate-line); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: var(--shadow); }
   .rail ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); position: relative; }
   .rail ol::before, .rail ol::after { content: ""; position: absolute; top: .55rem; height: 2px; left: calc(50% / var(--n)); right: calc(50% / var(--n)); background: var(--plate-line); }
   .rail ol::after { right: auto; width: calc((100% - 100% / var(--n)) * var(--p, 0)); background: var(--accent); transition: width .5s cubic-bezier(.2,.7,.2,1); }
@@ -221,6 +221,9 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
   .rail { bottom: .9rem; padding: .65rem 1rem .6rem; }
   .slide--intro .card__head { padding: 1.5rem 1.9rem; gap: .8rem; }
   h1 { font-size: clamp(3rem, 5.6vw, 5rem); }
+}
+@media (min-width: 60rem) and (max-width: 80rem) and (min-height: 34rem) {
+  .rail button { font-size: .6875rem; letter-spacing: .02em; }
 }
 @media (prefers-reduced-motion: reduce) {
   .stage.is-fading .track { animation: fade .25s ease; }
@@ -312,7 +315,7 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
           <span class="kicker">Lost Ark · Korean server</span>
           <h1>The road to winter</h1>
           <p class="dek">This page covers every promise from Smilegate's Oct 29 broadcast, in the order it comes due. Outgoing director Jeon Jae-hak called himself "a guilty man". This is what Lee Byung-tak now has to deliver, and what he has delivered so far.</p>
-          <p class="next" id="next">Next stop <b>Dec 16</b> <a href="#dec16">Last call for the West's catch-up events</a></p>
+          <p class="next" id="next">Next stop <b>Dec 30</b> <a href="#handover">The move to Smilegate, date by date</a></p>
           <div class="key" aria-label="Key">
             <span><i class="mk mk--date"></i>Confirmed date</span>
             <span><i class="mk mk--window"></i>A window, no exact date</span>
@@ -322,7 +325,7 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
             <span class="who who--lee">Lee Byung-tak, new director</span>
             <span class="who who--jeon">Jeon Jae-hak, outgoing director</span>
           </div>
-          <p class="note">Dates are for the Korean server unless a stop is tagged West. NA and EU get the winter update as <b>The Gods Collide</b>, rolling out in phases from Jan 20, 2027, about four weeks after Korea. Each stop that has come due has a "What happened" box. Every timecode opens that broadcast's VOD at that moment.</p>
+          <p class="note">Dates are for the Korean server unless a stop is tagged West. The winter update is <b>The Gods Collide</b>: Dec 23 in Korea, and in phases from Jan 20, 2027 in NA and EU. Each stop that has come due has a "What happened" box. Every timecode opens that broadcast's VOD at that moment.</p>
           <div class="only-stage"><a class="start" href="#nov4" data-go="1">Start the road <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a> <span class="hint">or use ← → on your keyboard</span></div>
         </div></div>
       </div>
@@ -399,6 +402,7 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
           <li><span><b>It shipped on Nov 18,</b> and two days later Lee admitted it widened the gaps between classes, most of all between supports: "We will absolutely narrow them."</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=1796s" aria-label="Watch at 0:29:56 in the Nov 20 broadcast VOD">0:29:56</a></span></li>
           <li><span><b>Why:</b> it was a slice of the Part 2 balance work pulled forward. The rest waits for the stat rework and lands with Part 2. Balance will be tuned to the latest raid, ahead of its release.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=1796s" aria-label="Watch at 0:29:56 in the Nov 20 broadcast VOD">0:29:56</a></span></li>
           <li><span><b>Bard's attack-power reduction</b> (our best reading of a muddy word) is set to work per party in Part 2, and support floors go up while ceilings come down.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=1796s" aria-label="Watch at 0:29:56 in the Nov 20 broadcast VOD">0:29:56</a></span></li>
+          <li><span><b>The rest shipped Dec 23</b> with the stat rework, for all 30 classes. Another balance patch follows on Jan 6.</span><span class="src"><span class="who">Patch notes</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13623">Korean notice</a></span></li>
         </ul></div>
         </div>
         <p class="read">The first real test of the new director. "About 10%" was said out loud, not shown on a slide, so check the numbers on patch day.</p>
@@ -427,6 +431,7 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
           <li><span><b>The gem cap, answered:</b> three level 10 gems make level 1 of a new top gem. This winter's cap is its level 2, six level 10s in all.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=5843s" aria-label="Watch at 1:37:23 in the Nov 20 broadcast VOD">1:37:23</a></span></li>
           <li><span><b>Also cut:</b> every rune, three of the six combat stats (a new one, Prowess, joins), and the Auction House, for now.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=6123s" aria-label="Watch at 1:42:03 in the Nov 20 broadcast VOD">1:42:03</a></span></li>
           <li><span><b>Held back:</b> one more growth system, for front-liners, revealed at LOA ON. Cards were not mentioned.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=4214s" aria-label="Watch at 1:10:14 in the Nov 20 broadcast VOD">1:10:14</a></span></li>
+          <li><span><b>Two things changed since:</b> the new gems are called Radiant Lv. 11 and 12, and from Dec 30 raid entry only looks at Combat Power.</span><span class="src"><span class="who">Director's letter</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13633">Korean notice</a></span></li>
         </ul></div>
         </div>
         <p class="read">They are gentle parenting the whales to be ready for a soft reset.</p>
@@ -445,7 +450,13 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
           <li><span><b>Every transfer table from Nov 20</b> went into one notice: gear, accessories, engravings, gems, combat, lifeskills, sailing, content and the Stronghold.</span></li>
           <li><span><b>Still missing:</b> what the tokens buy and at what rate (it says only "a set ratio"), and the Quality and Karma payouts. Those wait for the update notes.</span></li>
           <li><span><b>Edited since.</b> Dec 7: characters past your six now earn bound gold without waiting for the six to finish. Dec 8: the line saying each armor piece converts on its own item level was pulled as a misprint, with no replacement yet.</span></li>
+        </ul>
+        <div class="since"><ul class="promises">
+          <li><span><b>Korea's rates came with the Dec 23 patch:</b> 25 Destiny Destruction or Guardian Stones make 1 new stone, and 5 Abidos Fusion Materials make 1 new one. Leapstones and shards turn into coins you spend on other materials.</span><span class="src"><span class="who">Patch notes</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13623">Korean notice</a></span></li>
+          <li><span><b>The misprint is settled:</b> each new armor piece goes by the item level of your old piece in the same slot.</span><span class="src"><span class="who">Patch notes</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13623">Korean notice</a></span></li>
+          <li><span><b>The West's rates</b> aren't out yet.</span></li>
         </ul></div>
+        </div>
         <p class="read">It still looks like a soft reset, but we're still waiting on the official numbers and crowdsourced drop rates.</p>
       </article></div>
     </section>
@@ -459,7 +470,7 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
           <a class="out" href="https://thejunglewalrus.github.io/kr-patch-december-2-2026/patch-2026-12-02.html"><span class="out__kicker">Notice is out &middot; English translation</span><span class="out__title">Read the pre-registration notice</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </header>
         <div class="card__body"><ul class="promises">
-          <li><span><b>"War of the Gods" updates on Wed Dec 23.</b> Pre-registration runs until that maintenance; the reward coupon works from Dec 23 to Mar 17.</span></li>
+          <li><span><b>The Gods Collide updates on Wed Dec 23.</b> Pre-registration runs until that maintenance; the reward coupon works from Dec 23 to Mar 17.</span></li>
           <li><span><b>The name event</b> (PICK THE NAME) takes entries until Dec 16, and pre-registering adds one entry ticket. Per Nov 6: results Dec 16, won names usable Dec 23.</span></li>
         </ul></div>
         <div class="card__end"></div>
@@ -471,7 +482,7 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
       <div class="slide__inner"><article class="card">
         <header class="card__head">
           <div class="when"><span class="when__day">Window</span><span class="when__date">December</span></div>
-          <div class="tags"><span class="tag tag--kind">Releases</span><span class="tag">Month only</span></div>
+          <div class="tags"><span class="tag tag--kind">Releases</span><span class="tag">Month only</span><span class="tag tag--done">Delivered</span></div>
           <h2>A new class, a winter avatar, and LOA ON Winter</h2>
         </header>
         <div class="card__body"><ul class="promises">
@@ -480,8 +491,9 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
           <li><span><b>LOA ON Winter</b> comes before the winter update. No date was given.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=4636s" aria-label="Watch at 1:17:16 in the broadcast VOD">1:17:16</a></span></li>
         </ul>
         <div class="since"><ul class="promises">
-          <li><span><b>LOA ON Winter now has a date:</b> Sat Dec 19. See that stop.</span></li>
-          <li><span><b>The new class and the winter avatar:</b> neither is in the Nov 25 or Dec 2 notices, and neither came up on Nov 6 or Nov 20. Still open.</span></li>
+          <li><span><b>LOA ON Winter was Dec 19.</b> See that stop.</span></li>
+          <li><span><b>The new class is Tracer,</b> the female counterpart to Sharpshooter. She only uses bows: one style is a longbow with a huge shot, the other is rapid-fire crossbows. She came out Dec 23 in Korea.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=Ym1tt0X5fyI&amp;t=7372s" aria-label="Watch at 2:02:52 in the Dec 19 showcase VOD">2:02:52</a></span></li>
+          <li><span><b>Avatars:</b> a fourth Legendary set called Myth, with a rarer glowing version.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=Ym1tt0X5fyI&amp;t=14068s" aria-label="Watch at 3:54:28 in the Dec 19 showcase VOD">3:54:28</a></span></li>
         </ul></div>
         </div>
         <p class="read">If Part 2 isn't announced in full at LOA ON Winter it's an insane disappointment. That is the major test for Lee's leadership.</p>
@@ -492,7 +504,7 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
       <div class="slide__inner"><article class="card">
         <header class="card__head">
           <div class="when"><span class="when__day">Wednesday</span><span class="when__date">Dec 16</span><span class="when__count"></span></div>
-          <div class="tags"><span class="tag tag--west">West</span><span class="tag tag--kind">Deadline</span><span class="tag">Amazon, Dec 4</span></div>
+          <div class="tags"><span class="tag tag--west">West</span><span class="tag tag--kind">Deadline</span><span class="tag">Amazon, Dec 4</span><span class="tag tag--part">Closed</span></div>
           <h2>Last call for the West's catch-up events</h2>
         </header>
         <div class="card__body"><ul class="promises">
@@ -500,7 +512,13 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
           <li><span><b>Two free Powerpasses</b> (one for any class, one for Dimensionalist only) must be claimed and used by Dec 16.</span></li>
           <li><span><b>Jump-Up Boost and Rapid Growth</b> stop taking a character. Both events keep running to Jan 20, so pick yours before this maintenance.</span></li>
           <li><span><b>In Korea</b> the same day: name-event results, and pre-registration entry tickets close.</span></li>
+        </ul>
+        <div class="since"><ul class="promises">
+          <li><span><b>Both events stopped taking characters.</b> If you got one in, they still run to Jan 20. If you're brand new, there's no boost to start with right now.</span></li>
+          <li><span><b>The same maintenance brought <a href="https://www.playlostark.com/en-us/game/releases/crit-the-halls">Crit the Halls</a>:</b> Stacked Crit Hit (Korea's multi-crit), Denouement Extreme until Jan 13 and the Winter Festival until Jan 20.</span></li>
+          <li><span><b>Been away a while?</b> The official channel posted a <a href="https://www.youtube.com/watch?v=xbeJXLLIDGo">six-minute recap of the Part 1 story</a> on Dec 24, with English subtitles.</span></li>
         </ul></div>
+        </div>
         <div class="card__end"></div>
       </article></div>
     </section>
@@ -509,14 +527,25 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
       <div class="slide__inner"><article class="card">
         <header class="card__head">
           <div class="when"><span class="when__day">Saturday</span><span class="when__date">Dec 19</span><span class="when__count"></span></div>
-          <div class="tags"><span class="tag tag--kind">Showcase</span><span class="tag">Confirmed Nov 6</span></div>
+          <div class="tags"><span class="tag tag--kind">Showcase</span><span class="tag">Confirmed Nov 6</span><span class="tag tag--done">Delivered</span></div>
           <h2>LOA ON Winter</h2>
+          <a class="out" href="https://youtu.be/mdtRJDdDlX8"><span class="out__kicker">My breakdown is out &middot; YouTube</span><span class="out__title">Lost Ark Invites You Back</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </header>
         <div class="card__body"><ul class="promises">
           <li><span><b>KINTEX Exhibition Center 2, Ilsan,</b> up to 3,000 players, with a concert and hands-on events before the main show. Paid tickets from Dec 11 on Ticketlink, for accounts with a 1720+ character.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=7002s" aria-label="Watch at 1:56:42 in the Nov 20 broadcast VOD">1:56:42</a></span></li>
           <li><span><b>The held-back growth system</b>: long-term, built for front-liners, and arriving with the new raid, not with Part 2.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=4214s" aria-label="Watch at 1:10:14 in the Nov 20 broadcast VOD">1:10:14</a></span></li>
           <li><span><b>"Some more surprising things"</b> are still to come, he said on Nov 20. Nov 6 also promised a new mascot.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=7002s" aria-label="Watch at 1:56:42 in the Nov 20 broadcast VOD">1:56:42</a></span></li>
+        </ul>
+        <div class="since"><ul class="promises">
+          <li><span><b>You can solo up to Master.</b> Companion raids (you and three AI party members) run Normal, Hard and a new tier called Master. Party raids run Hard, Master and Nightmare.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=Ym1tt0X5fyI&amp;t=8274s" aria-label="Watch at 2:17:54 in the Dec 19 showcase VOD">2:17:54</a></span></li>
+          <li><span><b>Gold comes from two end-content clears per character, not three.</b> The rest moves into daily content, and Lee says the total stays the same. It started Dec 23 in Korea.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=Ym1tt0X5fyI&amp;t=16607s" aria-label="Watch at 4:36:47 in the Dec 19 showcase VOD">4:36:47</a></span></li>
+          <li><span><b>Everything except The First gets a little easier.</b></span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=Ym1tt0X5fyI&amp;t=16704s" aria-label="Watch at 4:38:24 in the Dec 19 showcase VOD">4:38:24</a></span></li>
+          <li><span><b>The held-back system is Consecration</b> (working name), a gold sink for front-liners. You upgrade a separate item from the new raid. At higher stages, four straight fails with nothing lit destroys that item. Your gear is fine.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=Ym1tt0X5fyI&amp;t=10503s" aria-label="Watch at 2:55:03 in the Dec 19 showcase VOD">2:55:03</a></span></li>
+          <li><span><b>Other regions came up:</b> Lee expects the overseas servers to catch up with Korea by about February. That's his estimate, and he didn't name the West.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=Ym1tt0X5fyI&amp;t=13265s" aria-label="Watch at 3:41:05 in the Dec 19 showcase VOD">3:41:05</a></span></li>
+          <li><span><b>A global race for The First,</b> on next summer's raid: The First : World. No rules, no regions, no start time yet.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=Ym1tt0X5fyI&amp;t=13231s" aria-label="Watch at 3:40:31 in the Dec 19 showcase VOD">3:40:31</a></span></li>
+          <li><span><b>The new mascot</b> is Toype (working name).</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=Ym1tt0X5fyI&amp;t=10053s" aria-label="Watch at 2:47:33 in the Dec 19 showcase VOD">2:47:33</a></span></li>
         </ul></div>
+        </div>
         <p class="read">This is the make-or-break day. We need to be recognized in the West, and hopefully there's a global TFM announcement.</p>
       </article></div>
     </section>
@@ -525,7 +554,7 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
       <div class="slide__inner"><article class="card">
         <header class="card__head">
           <div class="when"><span class="when__day">Wednesday</span><span class="when__date">Dec 23</span><span class="when__count"></span></div>
-          <div class="tags"><span class="tag tag--kind">Update</span><span class="tag">"Winter", December after LOA ON</span><span class="tag tag--done">Dated Dec 2</span></div>
+          <div class="tags"><span class="tag tag--kind">Update</span><span class="tag">"Winter", December after LOA ON</span><span class="tag tag--done">Delivered</span></div>
           <h2>The Sea of Aldebaran</h2>
         </header>
         <div class="card__body">
@@ -535,12 +564,18 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
           </figure>
           <ul class="promises">
             <li><span><b>A new wave of islands arrives. A third great sea</b> after Gienah and Procyon, named for Aldebaran, god of life: 17 islands at once, 4 of them Adventure Islands. Today's Adventure Islands retire to solo mode.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=7174s" aria-label="Watch at 1:59:34 in the broadcast VOD">1:59:34</a></span></li>
-            <li><span><b>Rasamoa</b>, capital of the Holy Sacrian Empire and the last great city; the story's subtitle is "War of the Gods".</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=7288s" aria-label="Watch at 2:01:28 in the broadcast VOD">2:01:28</a></span></li>
+            <li><span><b>Rasamoa</b>, capital of the Holy Sacrian Empire and the last great city; the story's subtitle is The Gods Collide.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=7288s" aria-label="Watch at 2:01:28 in the broadcast VOD">2:01:28</a></span></li>
             <li><span><b>Companions:</b> an AI party of Arkesia NPCs with dealer and support roles, earned through Adventurer Requests, not gacha. With them come Guardian Frontier and Companion Expedition.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=7361s" aria-label="Watch at 2:02:41 in the broadcast VOD">2:02:41</a></span></li>
           </ul>
           <div class="since"><ul class="promises">
-            <li><span><b>Korea's update has a date:</b> "War of the Gods" on Wed Dec 23. Korea's patch notes that day should bring the first real numbers: token rates, payouts, prices.</span></li>
-            <li><span><b>The West calls it The Gods Collide,</b> starting Jan 20, 2027, in phases. See that stop.</span></li>
+            <li><span><b>It shipped on the day,</b> with two rounds of fixes on Dec 24 and 25.</span><span class="src"><span class="who">Patch notes</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13623">Korean notice</a></span></li>
+            <li><span><b>The story</b> opens on the new continent, Sacria, in the middle of a civil war. You need item level 1700 to go there. The 17 islands give Breath of Life (working name) instead of Island Souls.</span><span class="src"><span class="who">Patch notes</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13623">Korean notice</a></span></li>
+            <li><span><b>Companions:</b> you can collect up to 40. They need to be Epic or better to fight next to you, and they get stronger with your Combat Power. They join you in raids, dailies and Guardian Frontier.</span><span class="src"><span class="who">Patch notes</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13623">Korean notice</a></span></li>
+            <li><span><b>Ark Booster:</b> one free ticket per person until Mar 17, for any character under 1725. You finish at 1725 with a full Ark Grid of Relic cores. On a new character you can change class as many times as you want until it ends.</span><span class="src"><span class="who">Event page</span><a href="https://lostark.game.onstove.com/Event/Promotion/Growth/261223">In Korean</a></span></li>
+            <li><span><b>Tracer</b> is out. Ancient Core selection chests you already saved don't work on her, but her growth event gives one at 4,500 Combat Power.</span><span class="src"><span class="who">Patch notes</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13623">Korean notice</a></span></li>
+            <li><span><b>Guardian Frontier</b> is a weekly ladder: you, three companions and 15 stages against the clock. The weekly reward only needs one of the three Guardians.</span><span class="src"><span class="who">Director's letter</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13633">Korean notice</a></span></li>
+            <li><span><b>Also in:</b> Toypia mini-games, Companion Expedition (it plays while you're offline) and sea fishing. If somebody beats your world record, they take the title.</span><span class="src"><span class="who">Patch notes</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13623">Korean notice</a></span></li>
+            <li><span><b>The West</b> is targeting Jan 20, 2027. See that stop.</span></li>
           </ul></div>
         </div>
         <p class="read">It's extremely important to keep the world feeling like an MMO by adding MMO features and if these land well they could pull players back in.</p>
@@ -551,7 +586,7 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
       <div class="slide__inner"><article class="card">
         <header class="card__head">
           <div class="when"><span class="when__day">Winter update</span><span class="when__date">The systems</span></div>
-          <div class="tags"><span class="tag tag--kind">Update</span><span class="tag">Same window</span></div>
+          <div class="tags"><span class="tag tag--kind">Update</span><span class="tag">Same window</span><span class="tag tag--done">Shipped Dec 23</span></div>
           <h2>The daily loop, the endgame and the UI</h2>
         </header>
         <div class="card__body"><ul class="promises">
@@ -563,12 +598,95 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
           <li><span><b>The Legendary avatar</b> arrives with the update, plus one more dye area, and dyeing no longer whitens other parts.</span><span class="src"><span class="who who--jeon">Jeon</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=8350s" aria-label="Watch at 2:19:10 in the broadcast VOD">2:19:10</a></span></li>
         </ul>
         <div class="since"><ul class="promises">
-          <li><span><b>The daily loop, in writing</b> (Amazon's Dec 4 Part 2 article): Chaos Dungeon, Chaos Gate, Kurzan Front, Ebony Cube and Primal Island are removed; Chaos Rift, Guardian Raid and Haal's Hourglass move into a new daily system.</span></li>
-          <li><span><b>Gold</b> comes only from end content: the Shadow Raids and Horizon Cathedral. Older raids stop paying gold.</span></li>
-          <li><span><b>Supports</b>: floors up, ceilings down, and support Combat Power scored like a DPS's (Nov 20).</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=2204s" aria-label="Watch at 0:36:44 in the Nov 20 broadcast VOD">0:36:44</a></span></li>
+          <li><span><b>Dailies are now Adventurer Request,</b> from item level 1700. Each character gets offered six a day and can do five. Chaos Rift, Guardian Raid, Haal's Hourglass and Cube are all in there. Chaos Dungeon is gone.</span><span class="src"><span class="who">Patch notes</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13623">Korean notice</a></span></li>
+          <li><span><b>They're solo, with companions.</b> Players asked for a party option and Lee said no. He wants dailies to be quick.</span><span class="src"><span class="who">Director's letter</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13633">Korean notice</a></span></li>
+          <li><span><b>Do five yourself</b> and you can pay gold to finish the rest of your roster's. The notes don't say how much.</span><span class="src"><span class="who">Patch notes</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13623">Korean notice</a></span></li>
+          <li><span><b>Golden Compass:</b> the more you play in a week, the more rewards you see at the reset, up to six per character. You pick one, and it's gone if you don't claim it that week.</span><span class="src"><span class="who">Patch notes</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13623">Korean notice</a></span></li>
+          <li><span><b>World Boss</b> runs Tuesday, Friday and Sunday, once a week per account. Up to 40 players share a battlefield, and every battlefield hits the same health bar.</span><span class="src"><span class="who">Patch notes</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13623">Korean notice</a></span></li>
+          <li><span><b>Gold comes from two raid clears a week per character.</b> Companion raids pay as much as a party on the same difficulty, but all of it is bound. Belgardin Nightmare pays the most: 75,000, all tradable. The notes don't say what dailies pay.</span><span class="src"><span class="who">Patch notes</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13623">Korean notice</a></span></li>
+          <li><span><b>Every raid now has a Combat Power minimum.</b> Belgardin goes from 2,000 on solo Normal to 8,800 on Nightmare.</span><span class="src"><span class="who">Patch notes</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13623">Korean notice</a></span></li>
+          <li><span><b>Combat is simpler:</b> pick a style and your stats place themselves. Skill runes are gone, and Adrenaline lasts 20 seconds instead of 6. Back Attack loses its crit bonus and Head Attack goes from 20% to 10% damage, with the difference put into class damage.</span><span class="src"><span class="who">Patch notes</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13623">Korean notice</a></span></li>
+          <li><span><b>Supports</b> get UI that shows when a buff is missing, and a message when they save somebody. Specialization does about half as much for them now, so playing the meter well pays off less.</span><span class="src"><span class="who">Patch notes</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13623">Korean notice</a></span></li>
+          <li><span><b>Party Finder</b> lets you apply to three parties at once, with instant join if your role and Combat Power match.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=Ym1tt0X5fyI&amp;t=11963s" aria-label="Watch at 3:19:23 in the Dec 19 showcase VOD">3:19:23</a></span></li>
         </ul></div>
         </div>
         <p class="read">This is gonna be a major change that could be fantastic or terrible depending on implementation.</p>
+      </article></div>
+    </section>
+
+    <section class="slide slide--right" id="letter" data-scene="04-clifftop" data-date="2026-12-25" data-label="Dec 25" data-mark="date">
+      <div class="slide__inner"><article class="card">
+        <header class="card__head">
+          <div class="when"><span class="when__day">Friday</span><span class="when__date">Dec 25</span><span class="when__count"></span></div>
+          <div class="tags"><span class="tag tag--kind">Letter</span><span class="tag">Posted at midnight in Korea</span><span class="tag tag--part">First fixes in</span></div>
+          <h2>A Christmas letter, and a plan for raiding with friends</h2>
+          <a class="out" href="https://youtu.be/vRzHtfr2B9E"><span class="out__kicker">My video is out &middot; YouTube</span><span class="out__title">Lost Ark Is Making Room for Your Friends</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </header>
+        <div class="card__body"><ul class="promises">
+          <li><span><b>Friends in companion raids.</b> Two of you bring two companions, three of you bring one. It's in development, with no date.</span><span class="src"><span class="who">Director's letter</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13633">Korean notice</a></span></li>
+          <li><span><b>Dec 30: item level stops counting for raid entry.</b> Only Combat Power will. Lee said keeping the old rule was their mistake, because one unlucky slot could lock you out.</span><span class="src"><span class="who">Director's letter</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13633">Korean notice</a></span></li>
+          <li><span><b>Dec 30: better gear drops more often</b> in the Shadow Raids on Hard and in every Horizon Cathedral difficulty.</span><span class="src"><span class="who">Director's letter</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13633">Korean notice</a></span></li>
+          <li><span><b>More party fights are planned,</b> both regular and one-off. No details yet.</span><span class="src"><span class="who">Director's letter</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13633">Korean notice</a></span></li>
+        </ul>
+        <div class="since"><ul class="promises">
+          <li><span><b>Fixed that same morning:</b> Cube monsters have 15% less health and Haal's Hourglass monsters 25% less. Guardian Frontier lets you start near your Combat Power. Master raids give you a revive, and Belgardin parties get two.</span><span class="src"><span class="who">Patch notes</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13634">Korean notice</a></span></li>
+        </ul></div>
+        </div>
+        <div class="card__end"></div>
+      </article></div>
+    </section>
+
+    <section class="slide slide--right" id="handover" data-scene="04-clifftop" data-date="2026-12-30" data-label="Dec 30" data-mark="date">
+      <div class="slide__inner"><article class="card">
+        <header class="card__head">
+          <div class="when"><span class="when__day">Wednesday</span><span class="when__date">Dec 30</span><span class="when__count"></span></div>
+          <div class="tags"><span class="tag tag--west">West</span><span class="tag tag--kind">Deadlines</span><span class="tag">Amazon, Dec 21 and 22</span></div>
+          <h2>The move to Smilegate, date by date</h2>
+          <a class="out" href="https://www.playlostark.com/en-us/news/articles/transition-key-dates"><span class="out__kicker">Amazon&#39;s article</span><span class="out__title">Transition: key dates</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </header>
+        <div class="card__body"><ul class="promises">
+          <li><span><b>Dec 30:</b> Royal Crystal purchases are turned off with this maintenance. You can still spend the ones you have.</span></li>
+          <li><span><b>Jan 11, 11:59 pm PT:</b> if you opted out of the data transfer, this is the last chance to reverse it. After that you'd start over from nothing.</span></li>
+          <li><span><b>Jan 13, 12:00 am PT:</b> the store and the currency exchange close until the move is done. Mari's Secret Shop ends for good, and <a href="https://www.playlostark.com/en-us/news/articles/part-2-services-and-shop-changes">a lot of permanent skins</a> go with it. Vestiges of the End and Denouement Extreme end with this maintenance too.</span></li>
+          <li><span><b>Jan 17 PT (Jan 18 UTC):</b> the game goes down for the move. Before that, claim your mail and the free gifts in your Product Inventory. Unclaimed gifts won't carry over.</span></li>
+          <li><span><b>Use your free Crystalline Aura before Jan 17.</b> Free ones you haven't used get deleted. Time that's already running turns into Arkia's Blessing, the new version, on every roster you have.</span></li>
+          <li><span><b>Inanna's Blessing</b> is going away and gets refunded in Royal Crystals.</span></li>
+          <li><span><b>Your characters, progress, items and currency move with you.</b> Chat history and friend or guild memos don't. Auction House listings get cancelled and mailed back.</span></li>
+        </ul></div>
+        <div class="card__end"></div>
+      </article></div>
+    </section>
+
+    <section class="slide slide--right" id="jan6" data-scene="04-clifftop" data-date="2027-01-06" data-label="Jan 6" data-mark="date">
+      <div class="slide__inner"><article class="card">
+        <header class="card__head">
+          <div class="when"><span class="when__day">Wednesday</span><span class="when__date">Jan 6, 2027</span><span class="when__count"></span></div>
+          <div class="tags"><span class="tag">Korea</span><span class="tag tag--kind">Patch</span><span class="tag">Promised Dec 25</span></div>
+          <h2>A second balance patch for Part 2</h2>
+        </header>
+        <div class="card__body"><ul class="promises">
+          <li><span><b>Class balance.</b> Lee said some classes lost the flow of their skills in the rework, and they're looking at the DPS gaps too. He didn't mention supports here.</span><span class="src"><span class="who">Director's letter</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13633">Korean notice</a></span></li>
+          <li><span><b>Less clicking:</b> rerolling Refine effects and Magick Infusion gets easier to repeat.</span><span class="src"><span class="who">Director's letter</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13633">Korean notice</a></span></li>
+        </ul></div>
+        <div class="card__end"></div>
+      </article></div>
+    </section>
+
+    <section class="slide slide--right" id="charnier" data-scene="04-clifftop" data-date="2027-01-20" data-label="Charnier" data-mark="date">
+      <div class="slide__inner"><article class="card">
+        <header class="card__head">
+          <div class="when"><span class="when__day">Wednesday</span><span class="when__date">Jan 20, 2027</span><span class="when__count"></span></div>
+          <div class="tags"><span class="tag">Korea</span><span class="tag tag--kind">Raid</span><span class="tag">Shown Dec 19</span></div>
+          <h2>Charnier, the third Shadow Raid</h2>
+        </header>
+        <div class="card__body"><ul class="promises">
+          <li><span><b>A four-player raid built around a puppet show.</b> Gate 1 has you cutting threads and dancing to classical music. In Gate 2 you throw wires to hold down a giant puppeteer. Charnier is our working spelling.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=Ym1tt0X5fyI&amp;t=8398s" aria-label="Watch at 2:19:58 in the Dec 19 showcase VOD">2:19:58</a></span></li>
+          <li><span><b>Ignore the item levels on the slide</b> (1740, 1765, 1790, 1815). From Dec 30, raids in Korea only check Combat Power, and Charnier's number isn't out yet.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=Ym1tt0X5fyI&amp;t=8880s" aria-label="Watch at 2:28:00 in the Dec 19 showcase VOD">2:28:00</a></span></li>
+          <li><span><b>Tier 5 accessories</b> drop here.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=Ym1tt0X5fyI&amp;t=10280s" aria-label="Watch at 2:51:20 in the Dec 19 showcase VOD">2:51:20</a></span></li>
+          <li><span><b>Consecration</b> starts with this raid, since the item you upgrade is farmed from it.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=Ym1tt0X5fyI&amp;t=10503s" aria-label="Watch at 2:55:03 in the Dec 19 showcase VOD">2:55:03</a></span></li>
+          <li><span><b>No Western date</b> for this raid. The West's update starting the same day is a separate thing.</span></li>
+        </ul></div>
+        <div class="card__end"></div>
       </article></div>
     </section>
 
@@ -576,17 +694,61 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
       <div class="slide__inner"><article class="card">
         <header class="card__head">
           <div class="when"><span class="when__day">Wednesday</span><span class="when__date">Jan 20, 2027</span><span class="when__count"></span></div>
-          <div class="tags"><span class="tag tag--west">West</span><span class="tag tag--kind">Update</span><span class="tag">Smilegate, Dec 4</span></div>
+          <div class="tags"><span class="tag tag--west">West</span><span class="tag tag--kind">Update</span><span class="tag">Smilegate, Dec 4</span><span class="tag">Amazon, Dec 21 and 22</span></div>
           <h2>The Gods Collide reaches NA and EU</h2>
           <a class="out" href="https://lostarkglobal.game.onstove.com/teaser"><span class="out__kicker">Smilegate's global teaser</span><span class="out__title">See The Gods Collide</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </header>
         <div class="card__body"><ul class="promises">
-          <li><span><b>Rolling out in phases from Jan 20:</b> new waters and continents, a major addition to the main story, new raids. Four weeks after Korea.</span></li>
-          <li><span><b>The Part 2 systems have no Western date.</b> Amazon, Dec 4: "We can't share a release date." Everything points at Jan 20, but nobody official has written it.</span></li>
-          <li><span><b>Smilegate takes over as publisher</b> in early 2027. Your account, characters and wallet carry over; claim your mail before the switch.</span></li>
+          <li><span><b>Rolling out in phases from Jan 20:</b> new waters and continents, a major addition to the main story, new raids.</span></li>
+          <li><span><b>The Part 2 systems come with it.</b> Amazon, Dec 21: "Part 2 will be applied on the transition date." The game goes down Jan 17 PT, and they're targeting Wed Jan 20 to reopen.</span></li>
+          <li><span><b>Smilegate takes over as publisher</b> in the same maintenance. You keep playing on Steam: accept the new Terms of Service at first login. STOVE becomes a second way to play.</span></li>
+          <li><span><b>Amazon has named these for Part 2:</b> <a href="https://www.playlostark.com/en-us/news/articles/part-2-services-and-shop-changes">Companions, Single Mode Raids, Guardian Frontier, Adventurer Request and Golden Compass</a>. They say details can still change.</span></li>
+          <li><span><b>Not confirmed for us:</b> Ark Booster, Tracer, Charnier and bringing friends into companion raids. None of them has a Western date.</span></li>
           <li><span><b>Same day:</b> Jump-Up Boost and Rapid Growth end, and the newsletter reward coupons arrive.</span></li>
         </ul></div>
         <p class="read">I would expect the Part 2 systems and the TBA female Sharpshooter to land on this day.</p>
+      </article></div>
+    </section>
+
+    <section class="slide slide--left" id="spring" data-scene="05-hot-spring" data-label="Feb-Apr" data-mark="window">
+      <figure class="band"><img src="art/05-hot-spring.webp" alt="" width="1920" height="1080" loading="lazy"><figcaption>After winter</figcaption></figure>
+      <div class="slide__inner"><article class="card">
+        <header class="card__head">
+          <div class="when"><span class="when__day">Window</span><span class="when__date">Feb to April</span></div>
+          <div class="tags"><span class="tag tag--kind">Releases</span><span class="tag">Shown Dec 19</span></div>
+          <h2>The rest of the season, and a raid to the beat</h2>
+        </header>
+        <div class="card__body"><ul class="promises">
+          <li><span><b>February:</b> Sergatone, a hunt for hidden Twilight members, plus a fishing tournament and Guardian Frontier rankings.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=Ym1tt0X5fyI&amp;t=14420s" aria-label="Watch at 4:00:20 in the Dec 19 showcase VOD">4:00:20</a></span></li>
+          <li><span><b>Feb 17:</b> Slayer's fourth voice gets re-recorded.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=Ym1tt0X5fyI&amp;t=17416s" aria-label="Watch at 4:50:16 in the Dec 19 showcase VOD">4:50:16</a></span></li>
+          <li><span><b>March:</b> new companions, a new Adventure Island, and Season 2 of Guardian Frontier and Peyto Members.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=Ym1tt0X5fyI&amp;t=14420s" aria-label="Watch at 4:00:20 in the Dec 19 showcase VOD">4:00:20</a></span></li>
+          <li><span><b>April:</b> Nita Cabera (working name), the first of the mid-size raids promised on Oct 29. It's all neon and lasers, and you fight to the beat. He didn't say how many players.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=Ym1tt0X5fyI&amp;t=8931s" aria-label="Watch at 2:28:51 in the Dec 19 showcase VOD">2:28:51</a></span></li>
+        </ul></div>
+        <div class="card__end"></div>
+      </article></div>
+    </section>
+
+    <section class="slide slide--left" id="summer" data-scene="05-hot-spring" data-label="Summer" data-mark="window">
+      <div class="slide__inner"><article class="card">
+        <header class="card__head">
+          <div class="when"><span class="when__day">Window</span><span class="when__date">Summer 2027</span></div>
+          <div class="tags"><span class="tag tag--kind">Next year</span></div>
+          <h2>Four raids a year, and a new kind of raid</h2>
+        </header>
+        <div class="card__body"><ul class="promises">
+          <li><span><b>A new type of top-end raid</b> next summer, "a level above the Shadow Raid".</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=3655s" aria-label="Watch at 1:00:55 in the broadcast VOD">1:00:55</a></span></li>
+          <li><span><b>Four raids a year, three months apart:</b> Middle Raids A and B between the summer and winter Shadow Raids.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=3655s" aria-label="Watch at 1:00:55 in the broadcast VOD">1:00:55</a></span></li>
+          <li><span><b>No new class next summer;</b> a maintenance period for aged classes instead.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=5176s" aria-label="Watch at 1:26:16 in the broadcast VOD">1:26:16</a></span></li>
+        </ul>
+        <div class="since"><ul class="promises">
+          <li><span><b>The new raid type is the God Raid.</b> The first boss is Krater (working spelling), goddess of wisdom, and it's the one that gets The First : World.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=Ym1tt0X5fyI&amp;t=13114s" aria-label="Watch at 3:38:34 in the Dec 19 showcase VOD">3:38:34</a></span></li>
+          <li><span><b>Origin Class replaces the new class.</b> Every class gets new skills, new passives and Identity changes.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=Ym1tt0X5fyI&amp;t=12867s" aria-label="Watch at 3:34:27 in the Dec 19 showcase VOD">3:34:27</a></span></li>
+          <li><span><b>The Land of Silence</b> is the first exploration continent, where you pick your own route.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=Ym1tt0X5fyI&amp;t=12508s" aria-label="Watch at 3:28:28 in the Dec 19 showcase VOD">3:28:28</a></span></li>
+          <li><span><b>Added on Nov 20:</b> the first honing expansion comes next summer. After it, only +25 can move on to the next stage (he did not say whether that is per slot).</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=3784s" aria-label="Watch at 1:03:04 in the Nov 20 broadcast VOD">1:03:04</a></span></li>
+          <li><span><b>Gear turns over every summer</b> (the left side of the screen), accessories every winter. Ella Stage 5 for the Sidereal weapon is also planned for summer 2027.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=2852s" aria-label="Watch at 0:47:32 in the Nov 20 broadcast VOD">0:47:32</a></span></li>
+        </ul></div>
+        </div>
+        <div class="card__end"></div>
       </article></div>
     </section>
 
@@ -605,32 +767,14 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
           <li><span><b>Server transfers</b> were not mentioned.</span></li>
         </ul>
         <div class="since"><ul class="promises">
-          <li><span><b>Part 2 is dated:</b> Dec 23 in Korea; Jan 20 in the West for The Gods Collide, with no date yet for the systems.</span></li>
+          <li><span><b>Part 2 is dated:</b> it's been out in Korea since Dec 23, and the West is targeting Jan 20.</span></li>
           <li><span><b>The six-character limit, answered Nov 6:</b> characters past your six earn bound gold in end content.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=G5Yd4BfblEI&amp;t=3387s" aria-label="Watch at 0:56:27 in the Nov 6 broadcast VOD">0:56:27</a></span></li>
-          <li><span><b>Server transfers are being prepared</b> (Nov 20). Notice "soon", no date.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=7002s" aria-label="Watch at 1:56:42 in the Nov 20 broadcast VOD">1:56:42</a></span></li>
-          <li><span><b>Cards:</b> in Amazon's Dec 4 article they apply automatically from your collection, with nothing to equip.</span></li>
-          <li><span><b>Still no word</b> on the roster safety net or Ark Grid cores.</span></li>
-        </ul></div>
-        </div>
-        <div class="card__end"></div>
-      </article></div>
-    </section>
-
-    <section class="slide slide--left" id="summer" data-scene="05-hot-spring" data-label="Summer" data-mark="window">
-      <div class="slide__inner"><article class="card">
-        <header class="card__head">
-          <div class="when"><span class="when__day">Window</span><span class="when__date">Summer 2027</span></div>
-          <div class="tags"><span class="tag tag--kind">Next year</span></div>
-          <h2>Four raids a year, and a new kind of raid</h2>
-        </header>
-        <div class="card__body"><ul class="promises">
-          <li><span><b>A new type of top-end raid</b> next summer, "a level above the Shadow Raid".</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=3655s" aria-label="Watch at 1:00:55 in the broadcast VOD">1:00:55</a></span></li>
-          <li><span><b>Four raids a year, three months apart:</b> Middle Raids A and B between the summer and winter Shadow Raids.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=3655s" aria-label="Watch at 1:00:55 in the broadcast VOD">1:00:55</a></span></li>
-          <li><span><b>No new class next summer;</b> a maintenance period for aged classes instead.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=_eH-NBn1LNU&amp;t=5176s" aria-label="Watch at 1:26:16 in the broadcast VOD">1:26:16</a></span></li>
-        </ul>
-        <div class="since"><ul class="promises">
-          <li><span><b>Added on Nov 20:</b> the first honing expansion comes next summer. After it, only +25 can move on to the next stage (he did not say whether that is per slot).</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=3784s" aria-label="Watch at 1:03:04 in the Nov 20 broadcast VOD">1:03:04</a></span></li>
-          <li><span><b>Gear turns over every summer</b> (the left side of the screen), accessories every winter. Ella Stage 5 for the Sidereal weapon is also planned for summer 2027.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=xgjuGnoQl0o&amp;t=2852s" aria-label="Watch at 0:47:32 in the Nov 20 broadcast VOD">0:47:32</a></span></li>
+          <li><span><b>Ark Grid, answered Dec 19:</b> only the cores change, and they fold into Origin Class next summer. Astrogems stay and keep their value, and cutting them gets simpler in the summer too.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=Ym1tt0X5fyI&amp;t=16423s" aria-label="Watch at 4:33:43 in the Dec 19 showcase VOD">4:33:43</a></span></li>
+          <li><span><b>Server transfers</b> are still being built. You'd move as a team, picked by a draw and not first come, first served. No date.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=Ym1tt0X5fyI&amp;t=17297s" aria-label="Watch at 4:48:17 in the Dec 19 showcase VOD">4:48:17</a></span></li>
+          <li><span><b>Cards</b> apply on their own from your collection now. Nothing to equip.</span><span class="src"><span class="who">Patch notes</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13623">Korean notice</a></span></li>
+          <li><span><b>Still no word</b> on the roster safety net.</span></li>
+          <li><span><b>New, and also without a date:</b> bringing one or two friends into companion raids.</span><span class="src"><span class="who">Director's letter</span><a href="https://lostark.game.onstove.com/News/Notice/Views/13633">Korean notice</a></span></li>
+          <li><span><b>Persona Nexus,</b> a mode where you play as the NPCs, was shown on Dec 19 with no date.</span><span class="src"><span class="who who--lee">Lee</span><a class="tc" href="https://www.youtube.com/watch?v=Ym1tt0X5fyI&amp;t=12649s" aria-label="Watch at 3:30:49 in the Dec 19 showcase VOD">3:30:49</a></span></li>
         </ul></div>
         </div>
         <div class="card__end"></div>
@@ -645,9 +789,9 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
         </header>
         <div class="credits">
           <div><h3>The broadcast</h3><p>Smilegate's live broadcast "Is Lost Ark OK as it is?", Oct 29, 2026: <a href="https://www.youtube.com/watch?v=_eH-NBn1LNU">the VOD</a> and the <a href="https://lostark.game.onstove.com/News/Notice/Views/13579">official notice</a>.</p></div>
-          <div><h3>Since then</h3><p>The 8th anniversary broadcast, Nov 6: <a href="https://www.youtube.com/watch?v=G5Yd4BfblEI">the VOD</a>. The Part 2 growth broadcast, Nov 20: <a href="https://www.youtube.com/watch?v=xgjuGnoQl0o">the VOD</a>. Our English translations of the <a href="https://thejunglewalrus.github.io/kr-patch-november-4-2026/patch-2026-11-04.html">Nov 4 patch</a>, the <a href="https://thejunglewalrus.github.io/kr-patch-november-25-2026/patch-2026-11-25.html">Nov 25 transfer notice</a> and the <a href="https://thejunglewalrus.github.io/kr-patch-december-2-2026/patch-2026-12-02.html">Dec 2 pre-registration</a>. For the West: Amazon's <a href="https://www.playlostark.com/en-us/news/articles/part-2-changes-gear-growth-systems">Part 2 article</a> (Dec 4) and Smilegate's <a href="https://lostarkglobal.game.onstove.com/teaser">The Gods Collide teaser</a>.</p></div>
-          <div><h3>About this page</h3><p>Translated and read by thejunglewalrus from the Korean broadcasts. Thanks to wineblue, Memorizer and ohbenjitv, who translated them live. Updated Dec 10, 2026.</p></div>
-          <div><h3>Watch the breakdown</h3><p>Live on <a href="https://www.twitch.tv/thejunglewalrus">twitch.tv/thejunglewalrus</a>. In chat: <b>!roadtowinter</b>. On YouTube: <a href="https://youtu.be/AiP75KNL6mM">Honing won't raise your item level - Lost Ark's new Direction</a> (the Nov 20 broadcast) and <a href="https://youtu.be/FwvXNEFXV1g">Smilegate Finally Showed Up for the West</a> (The Gods Collide).</p></div>
+          <div><h3>Since then</h3><p>The 8th anniversary broadcast, Nov 6: <a href="https://www.youtube.com/watch?v=G5Yd4BfblEI">the VOD</a>. The Part 2 growth broadcast, Nov 20: <a href="https://www.youtube.com/watch?v=xgjuGnoQl0o">the VOD</a>. LOA ON Winter, Dec 19: <a href="https://www.youtube.com/watch?v=Ym1tt0X5fyI">the VOD</a>. Korea's <a href="https://lostark.game.onstove.com/News/Notice/Views/13623">Dec 23 patch notes</a> and the <a href="https://lostark.game.onstove.com/News/Notice/Views/13633">director's Dec 25 letter</a>, both in Korean; the English here is ours. Our English translations of the <a href="https://thejunglewalrus.github.io/kr-patch-november-4-2026/patch-2026-11-04.html">Nov 4 patch</a>, the <a href="https://thejunglewalrus.github.io/kr-patch-november-25-2026/patch-2026-11-25.html">Nov 25 transfer notice</a> and the <a href="https://thejunglewalrus.github.io/kr-patch-december-2-2026/patch-2026-12-02.html">Dec 2 pre-registration</a>. For the West: Amazon's <a href="https://www.playlostark.com/en-us/news/articles/part-2-changes-gear-growth-systems">Part 2 article</a> (Dec 4) and <a href="https://www.playlostark.com/en-us/news/articles/transition-key-dates">transition dates</a> (Dec 21) and <a href="https://www.playlostark.com/en-us/news/articles/part-2-services-and-shop-changes">services and shop changes</a> (Dec 22), and Smilegate's <a href="https://lostarkglobal.game.onstove.com/teaser">The Gods Collide teaser</a>.</p></div>
+          <div><h3>About this page</h3><p>Translated and read by thejunglewalrus from the Korean broadcasts. Thanks to wineblue, Memorizer and ohbenjitv, who translated them live. Dec 19 details come from the slides and a machine transcript of the Korean audio, checked against live translators. Updated Dec 27, 2026.</p></div>
+          <div><h3>Watch the breakdown</h3><p>Live on <a href="https://www.twitch.tv/thejunglewalrus">twitch.tv/thejunglewalrus</a>. In chat: <b>!roadtowinter</b>. On YouTube: <a href="https://youtu.be/vRzHtfr2B9E">Lost Ark Is Making Room for Your Friends</a> (the Dec 25 letter), <a href="https://youtu.be/mdtRJDdDlX8">Lost Ark Invites You Back</a> (LOA ON Winter), <a href="https://youtu.be/AiP75KNL6mM">Honing won't raise your item level - Lost Ark's new Direction</a> (the Nov 20 broadcast) and <a href="https://youtu.be/FwvXNEFXV1g">Smilegate Finally Showed Up for the West</a> (The Gods Collide).</p></div>
           <div class="only-stage"><a class="start" href="#start" data-go="0">Back to the start</a></div>
         </div>
         <div class="card__end"></div>
@@ -659,7 +803,7 @@ h1 { margin: 0; font: 700 clamp(3rem, 6.6vw, 6.25rem)/.88 var(--font-display); l
   <div class="chrome">
     <div class="topbar">
       <a class="brand" href="#start" data-go="0"><b>The road to winter</b><span>Lost Ark · KR</span></a>
-      <span class="count" aria-live="polite"><b id="countNow">1</b> / <span id="countAll">12</span></span>
+      <span class="count" aria-live="polite"><b id="countNow">1</b> / <span id="countAll">21</span></span>
     </div>
     <button class="arrow arrow--prev" type="button" aria-label="Previous stop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg><span class="arrow__label"></span></button>
     <button class="arrow arrow--next" type="button" aria-label="Next stop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg><span class="arrow__label"></span></button>
